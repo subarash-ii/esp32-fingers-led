@@ -59,15 +59,43 @@ flowchart LR
 
 Each LED is wired with its own 220 Ω current-limiting resistor between the GPIO pin and the LED anode; all LED cathodes share a common GND.
 
-| Finger | LED | ESP32 pin |
-|--------|-----|-----------|
-| Index  | D1  | GPIO13    |
-| Middle | D2  | GPIO12    |
-| Ring   | D3  | GPIO14    |
-| Pinky  | D4  | GPIO27    |
+<table align="center">
+  <thead>
+    <tr>
+      <th>Finger</th>
+      <th>LED</th>
+      <th>ESP32 pin</th>
+    </tr>
+  </thead>
+  <tbody>
+    <tr>
+      <td>Index</td>
+      <td>D1</td>
+      <td>GPIO13</td>
+    </tr>
+    <tr>
+      <td>Middle</td>
+      <td>D2</td>
+      <td>GPIO12</td>
+    </tr>
+    <tr>
+      <td>Ring</td>
+      <td>D3</td>
+      <td>GPIO14</td>
+    </tr>
+    <tr>
+      <td>Pinky</td>
+      <td>D4</td>
+      <td>GPIO27</td>
+    </tr>
+  </tbody>
+</table>
 
 <p align="center">
-  <img src="assets/schema.png" alt="Circuit schematic" width="500">
+  <picture>
+    <source media="(prefers-color-scheme: dark)" srcset="assets/schema-dark.png">
+    <img src="assets/schema.png" alt="Circuit schematic" width="420">
+  </picture>
 </p>
 
 ## 🚀 Getting started
@@ -158,7 +186,8 @@ One byte per frame, sent at 115200 baud. Each bit corresponds to one finger (`1`
 ```
 esp32-fingers-led/
 ├── assets/
-│   └── schema.png          # circuit schematic
+│   ├── schema.png          # circuit schematic (light theme)
+│   └── schema-dark.png     # circuit schematic (dark theme)
 ├── esp32_firmware/         # PlatformIO project (ESP32 firmware)
 │   ├── src/
 │   │   └── main.cpp
