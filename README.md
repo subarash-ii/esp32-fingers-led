@@ -186,8 +186,6 @@ One byte per frame, sent at 115200 baud. Each bit corresponds to one finger (`1`
 ```
 esp32-fingers-led/
 ├── assets/
-│   ├── schema.png          # circuit schematic (light theme)
-│   └── schema-dark.png     # circuit schematic (dark theme)
 ├── esp32_firmware/         # PlatformIO project (ESP32 firmware)
 │   ├── src/
 │   │   └── main.cpp
